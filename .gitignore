@@ -1,0 +1,14 @@
+application.log
+build
+out
+.idea/*
+!.idea/externalDependencies.xml
+.gradle
+.kotlin
+.lwjgl
+video/
+screenshots/
+gui-parameters/
+ffmpegOutput.txt
+ShaderError.glsl
+
